@@ -14,7 +14,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-pulse = CityPulse(os.getenv("CITYPULSE_DATABASE", "citypulse.sqlite3"))
+pulse = CityPulse(os.getenv("CITYPULSE_DATABASE", "/tmp/citypulse.sqlite3"))
 
 
 class Observation(BaseModel):
