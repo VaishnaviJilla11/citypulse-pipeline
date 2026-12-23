@@ -4,3 +4,6 @@ __pycache__/
 .env
 citypulse.sqlite3
 .vercel
+build/
+*.egg-info/
+.vercel/
