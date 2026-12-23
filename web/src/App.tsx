@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './product.css'
 
-const API = 'http://127.0.0.1:8030'
+const API = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8030'
 
 type Observation = { city: string; observed_at: string; temperature_c: number; humidity_pct: number; pm25: number }
 type Summary = { count: number; latest_observed_at: string | null; average_temperature_c: number | null; average_humidity_pct: number | null; average_pm25: number | null; freshness: string }
